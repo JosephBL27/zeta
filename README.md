@@ -1,5 +1,7 @@
 # ZETA
 
+**Case study:** [josephbl27.github.io/#zeta](https://josephbl27.github.io/#zeta), part of [my portfolio](https://josephbl27.github.io/).
+
 **Live dashboard: [{{PORTFOLIO_URL}}/demos/zeta/]({{PORTFOLIO_URL}}/demos/zeta/)**
 
 A Chrome extension and a dashboard for [Zetamac](https://arithmetic.zetamac.com/),
