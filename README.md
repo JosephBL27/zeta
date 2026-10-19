@@ -1,10 +1,16 @@
 # ZETA
 
-**Case study:** [josephbl27.github.io/#zeta](https://josephbl27.github.io/#zeta), part of [my portfolio](https://josephbl27.github.io/).
+> **This is the original prototype. ZETA Coach replaces it:**
+> [website](https://josephbl27.github.io/zeta-coach/) (runs in your browser, nothing to install),
+> [latest release](https://github.com/JosephBL27/zeta-coach/releases/latest) (extension zips, loaded by hand) and
+> [source](https://github.com/JosephBL27/zeta-coach).
+> Free, no account, no API key.
 
-**Live dashboard: [{{PORTFOLIO_URL}}/demos/zeta/]({{PORTFOLIO_URL}}/demos/zeta/)**
+**Prototype case study:** [josephbl27.github.io/#zeta](https://josephbl27.github.io/#zeta), part of [my portfolio](https://josephbl27.github.io/).
 
-A Chrome extension and a dashboard for [Zetamac](https://arithmetic.zetamac.com/),
+**Live prototype dashboard: [https://josephbl27.github.io/demos/zeta/](https://josephbl27.github.io/demos/zeta/)**
+
+The prototype is a Chrome extension and a dashboard for [Zetamac](https://arithmetic.zetamac.com/),
 the 120-second mental-math drill used in trading-interview prep. The extension
 times every single problem I answer, and the dashboard decides what I should
 drill next. It holds 328 runs and 15,293 individually timed questions.
@@ -17,7 +23,12 @@ Zetamac only tells you a final score. A score of 60 says nothing about whether
 you are slow on ×7, on division by 8, or on subtraction with a borrow. I wanted
 to see each problem, then train the specific families that are actually slow.
 
-## How it works
+## How it works (the prototype)
+
+*This section describes the prototype only. ZETA Coach no longer works this way:
+it saves every question without copy and paste, and it picks focus problems with
+different rules, so step 4 no longer applies. Do not follow this section as
+current advice.*
 
 1. **The extension watches the page.** A content script observes the problem
    text and the answer box, and timestamps each keystroke. When the problem
@@ -39,7 +50,10 @@ to see each problem, then train the specific families that are actually slow.
 
 ![Per-operation timing and the evidence gates](docs/screenshots/evidence-gates.webp)
 
-## Run it
+## Run it (the prototype)
+
+These steps run the prototype, which stays here as a record. To use ZETA Coach,
+start from the links at the top of this page.
 
 - **Extension:** open `chrome://extensions`, turn on Developer mode, click
   **Load unpacked** and pick the `extension/` folder. Then open
